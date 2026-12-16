@@ -83,7 +83,7 @@ def draw():
     )
     svg.append("</g></svg>")
     (ROOT / "figures" / "calcium.svg").write_text(
-        "\n".join(svg), encoding="utf8", newline="\n"
+        "\n".join(svg) + "\n", encoding="utf8", newline="\n"
     )
 
 
