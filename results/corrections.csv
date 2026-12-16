@@ -1,0 +1,13 @@
+method,days_each_side,base_ppm,remaining_ppm,detected
+single,2,355.91,268.77,0
+single,3,355.91,258.56,0
+single,5,355.91,261.01,0
+core,2,355.91,276.81,0
+core,3,355.91,249.78,0
+core,5,355.91,250.24,0
+outer,2,355.91,275.81,0
+outer,3,355.91,248.25,0
+outer,5,355.91,248.94,0
+harmonic,2,355.91,291.22,0
+harmonic,3,355.91,269.08,0
+harmonic,5,355.91,272.51,0

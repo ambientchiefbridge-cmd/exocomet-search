@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exocomet-search"
+version = "0.1.0"
+description = "Screen TESS light curves and test variable calcium absorption in Beta Pictoris"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=2.0,<3", "scipy>=1.14,<2"]
+
+[project.scripts]
+exocomet-search = "exocomet_search.cli:main"
+
+[tool.setuptools]
+packages = ["exocomet_search"]
