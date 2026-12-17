@@ -1,0 +1,5 @@
+# Legacy files > 5,000,000 bytes committed prior to guardrails.
+# Do not add new binaries here; use Git LFS, Release assets, or external manifests.
+data/astars.npz
+data/harps_headers.zip
+data/spectra.npz
